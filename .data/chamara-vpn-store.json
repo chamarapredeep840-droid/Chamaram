@@ -1,0 +1,17 @@
+{
+  "adminPasscodeHash": null,
+  "users": {chamara
+    "chamara": {
+      "username": "chamara",
+      "passwordHash": "$2b$12$6zv7zF8kFVuCw6jh6ymN.eZ61w0Q0EzzRyEJCR1wGOLFcYWKl./wK",
+      "role": "user",
+      "boundDeviceId": null,
+      "expiresAt": "2027-03-09T06:25:45.923Z",
+      "dataLimitGb": 500,
+      "dataUsedGb": 0,
+      "createdAt": "2026-12-09T06:25:45.923Z",
+      "lastLoginAt": null,
+      "tokenValidAfter": 0
+    }
+  }
+}
